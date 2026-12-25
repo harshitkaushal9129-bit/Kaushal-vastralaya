@@ -1,0 +1,25 @@
+/* Golden theme: gold sirf main action aur chune hue item par */
+html:not([data-theme="neon"]) body{--line:#e7a52f33;--muted:#b9b0bd;background:#0f111c!important;color:#f6efe6}
+/* normal buttons: shaant dark, gold kinara */
+html:not([data-theme="neon"]) button,html:not([data-theme="neon"]) .btn.outline,html:not([data-theme="neon"]) .mini,html:not([data-theme="neon"]) .menu-link{background:#202335!important;color:#f6e6c6!important;border:1px solid #e7a52f40!important;box-shadow:none!important}
+/* main action */
+html:not([data-theme="neon"]) .btn.primary,html:not([data-theme="neon"]) button[type="submit"]{background:linear-gradient(135deg,#ffd27a,#e98a2c)!important;color:#22160a!important;border-color:#ffd27a!important}
+html:not([data-theme="neon"]) .dangerbtn{background:#3a1d27!important;color:#ff9aa5!important;border-color:#a8485766!important}
+/* jo hisse safed reh gaye the */
+html:not([data-theme="neon"]) :is(.stats article,.panel,.modal,.auth-card,.quick-product,.ledgerhero,.inline-create){background:#191c2b!important;color:#f6efe6!important;border-color:#e7a52f33!important}
+html:not([data-theme="neon"]) :is(.stockcard,.selecteditem,.gstbox,.totalbar,.balance-preview,.shortcut-note){background:#222538!important;color:#f3dfb8!important;border-color:#e7a52f40!important}
+html:not([data-theme="neon"]) .stockcard.chosen{border-color:#ffbf55!important;box-shadow:0 0 0 2px #ffbf55!important}
+html:not([data-theme="neon"]) :is(.tag,.goldmini){background:#e7a52f22!important;color:#ffca72!important;border-color:#e7a52f55!important}
+html:not([data-theme="neon"]) tbody tr:hover{background:#ffffff08!important}
+html:not([data-theme="neon"]) .customer-card{background:#1b2a42!important;color:#bcd8ff!important;border-color:#4f78b566!important}
+html:not([data-theme="neon"]) .supplier-card{background:#3a2720!important;color:#ffd0a6!important;border-color:#c07b4666!important}
+html:not([data-theme="neon"]) :is(p,label){color:#d5ccd3}
+html:not([data-theme="neon"]) input::placeholder,html:not([data-theme="neon"]) textarea::placeholder{color:#8e879c}
+html:not([data-theme="neon"]) :is(input,select,textarea):focus{border-color:#ffbf55!important;outline:2px solid #ffbf5555}
+/* tabs aur cards */
+html:not([data-theme="neon"]) .vh .vh-tabs button{background:transparent!important;border-color:transparent!important;color:#aaa6bc!important}
+html:not([data-theme="neon"]) .vh .vh-tabs button.on{background:linear-gradient(135deg,#ffd27a,#e98a2c)!important;color:#22160a!important}
+html:not([data-theme="neon"]) .vh .vh-card.primary{background:#2c2533!important;color:#fff1d7!important;border-color:#ffbf55!important}
+html:not([data-theme="neon"]) .mobile-nav button{background:transparent!important;border-color:transparent!important;color:#b9b4c8!important}
+html:not([data-theme="neon"]) .mobile-nav button.active{background:#e7a52f26!important;color:#ffca72!important;border-color:#e7a52f55!important}
+html:not([data-theme="neon"]) .mobile-nav .vh-fab i{margin:0;width:auto;height:auto;border:0;background:none;box-shadow:none;color:inherit}

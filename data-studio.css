@@ -1,0 +1,14 @@
+#axStudio .ax-grid{margin-bottom:10px}
+#axStudio label{display:block;margin:6px 0;font-size:12px}
+#axStudio select,#axStudio input{margin:4px 0}
+#axStudio button{padding:9px 12px;margin:3px}
+.ds-row{display:flex;gap:8px;flex-wrap:wrap}.ds-row label{flex:1;min-width:130px}
+.ds-scroll{overflow:auto;max-height:60vh;border:1px solid #e7a52f44;border-radius:12px;margin:10px 0}
+#axStudio table{width:100%;border-collapse:collapse;background:#141726}
+#axStudio th,#axStudio td{padding:9px;text-align:left;border-bottom:1px solid #ffffff18;color:#f8f2e9;font-size:12px}
+#axStudio th{position:sticky;top:0;background:#24283d}
+.ds-nest{padding-left:8px;border-left:2px solid #e7a52f55}
+.ds-line{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;padding:8px;border:1px solid #e7a52f44;border-radius:12px;margin-bottom:8px}
+.ds-bar{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,2fr) auto;gap:8px;align-items:center;font-size:12px;margin:6px 0}
+.ds-bar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ds-bar i{background:#ffffff14;border-radius:6px;height:12px}.ds-bar u{display:block;height:100%;border-radius:6px}

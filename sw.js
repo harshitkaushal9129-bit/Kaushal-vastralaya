@@ -1,0 +1,5 @@
+const CACHE='kv-v3.3-config';
+const CORE=['./data-studio.js','./data-studio.css','./logo-192.png','./logo-maskable-192.png','./logo.png','./logo-maskable.png','./tally.js','./pos.js','./games.js','./golden.css','./app-tabs.css','./app-tabs.js','./voucher-hub.css','./voucher-hub.js','./','./index.html','./account-management.html','./notification.html','./style.css','./app.js','./firebase-config.js','./firebase-sync.js','./auth-ui.js','./security.js','./logo.svg','./manifest.json'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(a=>Promise.all(a.filter(x=>x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===location.origin)e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{if(res.ok){const copy=res.clone();caches.open(CACHE).then(c=>c.put(e.request,copy));}return res}).catch(()=>caches.match('./index.html'))))});

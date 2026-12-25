@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Kaushal Vastralaya Ultimate Business Suite",
+  "short_name": "KV Ultimate",
+  "description": "Offline-first retail business management: billing, ledgers, inventory, GST, BOM and vouchers for Kaushal Vastralaya.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#101a2b",
+  "theme_color": "#07111d",
+  "lang": "hi-IN",
+  "dir": "ltr",
+  "categories": ["business", "finance", "shopping", "productivity"],
+  "icons": [
+    { "src": "logo-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "logo-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "logo-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "POS billing", "short_name": "POS", "url": "./index.html#pos", "icons": [{ "src": "logo-192.png", "sizes": "192x192" }] },
+    { "name": "Voucher center", "short_name": "Voucher", "url": "./index.html#vouchers", "icons": [{ "src": "logo-192.png", "sizes": "192x192" }] }
+  ]
+}

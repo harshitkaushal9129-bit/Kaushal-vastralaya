@@ -1,0 +1,33 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "storefront": {
+      "products": {
+        ".read": true,
+        ".write": "auth != null && auth.token.email === 'harshitkaushal9129@gmail.com'"
+      },
+      "meta": {
+        ".read": true,
+        ".write": "auth != null && auth.token.email === 'harshitkaushal9129@gmail.com'"
+      }
+    },
+    "storeOrders": {
+      ".read": "auth != null && auth.token.email === 'harshitkaushal9129@gmail.com'",
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.token.email === 'harshitkaushal9129@gmail.com')",
+        "$orderId": {
+          ".write": "auth != null && (auth.token.email === 'harshitkaushal9129@gmail.com' || (auth.uid === $uid && !data.exists()))",
+          ".validate": "newData.hasChildren(['id','customer','items','total','createdAt','paymentStatus']) && newData.child('items').hasChildren() && newData.child('total').isNumber() && newData.child('total').val() > 0"
+        }
+      }
+    },
+    "kvUsers": {
+      ".read": "auth != null && auth.token.email === 'harshitkaushal9129@gmail.com'",
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    }
+  }
+}
