@@ -78,7 +78,17 @@
      if(String(x.item||'').toLowerCase()===String(p.name||'').toLowerCase())qty-=Number(x.qty)||0;
     });
 
+    // ERP sirf apna badlaav (nayi sale/purchase) lagata hai,
+    // Store Admin mein set kiya stock overwrite nahi karta.
+    const sized=old.sizes&&!Array.isArray(old.sizes);
+    let stock=Math.max(0,qty);
+    if(old.stock!==undefined){
+     const change=sized||old.erpStock===undefined?0:qty-old.erpStock;
+     stock=Math.max(0,Number(old.stock)+change);
+    }
+
     return {
+     ...old,
      id:p.id,
      sku:p.sku||'',
      name:p.name,
@@ -87,11 +97,12 @@
      price:Number(p.rate)||0,
      mrp:Number(p.mrp)||Number(p.rate)||0,
      gst:Number(p.gst)||0,
-     stock:Math.max(0,qty),
+     stock,
+     erpStock:qty,
      image:p.image||old.image||'',
-     sizes:p.sizes||['S','M','L','XL','XXL'],
+     sizes:old.sizes||p.sizes||['S','M','L','XL','XXL'],
      colors:p.colors||[],
-     active:p.online!==false&&qty>0,
+     active:p.online!==false&&stock>0,
      updatedAt:Date.now()
     };
    });
